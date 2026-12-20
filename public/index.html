@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="RATEXTERNAL — digital products, member access and customer support.">
+  <title>RATEXTERNAL — Digital Products & Member Access</title>
+  <link rel="icon" href="assets/favicon.png?v=3" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="topline"></div>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="RATEXTERNAL home">
+        <img src="assets/ratexternal-rat-original.webp?v=3" alt="RATEXTERNAL rat logo" class="brand-mark">
+        <span>RATEXTERNAL<small>.LOL</small></span>
+      </a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#services">Products</a><a href="#community">Community</a><a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="button button-quiet" data-open-auth="login">Log in</button>
+        <button class="button button-primary" data-open-auth="register">Create account <span>↗</span></button>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+    <nav class="mobile-nav" id="mobileNav">
+      <a href="#services">Products</a><a href="#community">Community</a><a href="#faq">FAQ</a>
+      <button data-open-auth="login">Log in</button>
+      <button data-open-auth="register">Create account ↗</button>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero container">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> MEMBER NETWORK <i> / </i> ONLINE</div>
+        <p class="overline">YOUR ACCOUNT · YOUR ACCESS</p>
+        <h1>Premium access.<br><em>One place.</em></h1>
+        <p class="hero-lead">Explore our digital products, manage your account and get help from our support team.</p>
+        <div class="hero-buttons">
+          <button class="button button-primary button-large" data-open-auth="register">Get started <span>↗</span></button>
+          <a class="button button-outline button-large" href="https://discord.gg/GazRdp77p" target="_blank" rel="noopener">Join Discord ↗</a>
+        </div>
+        <div class="hero-note mono"><span>RX / MEMBER ACCESS</span><span>EST. 2026</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-glow"></div>
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="logo-tile"><img src="assets/ratexternal-rat-original.webp?v=3" alt="RATEXTERNAL rat emblem"><span>RX</span></div>
+        <div class="float-card card-top"><span class="mini-dot"></span> COMMUNITY <b>01</b></div>
+        <div class="float-card card-bottom"><span>ACCOUNT STATUS</span><b>READY <i>↗</i></b></div>
+        <div class="visual-caption mono">RATEXTERNAL / PRIVATE MEMBER SPACE</div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Features">
+      <div class="ticker-track mono"><span>COMMUNITY FIRST <b>✳</b></span><span>MEMBER ACCESS <b>✳</b></span><span>HUMAN SUPPORT <b>✳</b></span><span>DIGITAL SERVICES <b>✳</b></span><span>COMMUNITY FIRST <b>✳</b></span><span>MEMBER ACCESS <b>✳</b></span><span>HUMAN SUPPORT <b>✳</b></span><span>DIGITAL SERVICES <b>✳</b></span></div>
+    </section>
+
+    <section class="section container" id="services">
+      <div class="section-heading">
+        <div><p class="overline">01 / THE PLATFORM</p><h2>Access made simple<span>.</span></h2></div>
+        <p>Explore membership options and access customer support from your account.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card">
+          <div class="service-number mono">01 — ACCOUNT</div><div class="service-icon">◈</div>
+          <h3>Your account</h3><p>Create an account and keep your member details in one place.</p>
+          <button class="text-link" data-open-auth="register">Create account <span>↗</span></button>
+        </article>
+        <article class="service-card featured">
+          <div class="service-number mono">02 — COMMUNITY</div><div class="service-icon">⌘</div>
+          <h3>Community Discord</h3><p>Join the community for announcements and support.</p>
+          <a class="text-link" href="https://discord.gg/GazRdp77p" target="_blank" rel="noopener">Join the server <span>↗</span></a>
+        </article>
+        <article class="service-card">
+          <div class="service-number mono">03 — SUPPORT</div><div class="service-icon">✳</div>
+          <h3>Live support</h3><p>Contact the team about orders, account access and general questions.</p>
+          <a class="text-link" href="#community">View support <span>↗</span></a>
+        </article>
+      </div>
+    </section>
+
+
+    <section class="section container" id="products">
+      <div class="section-heading"><div><p class="overline">01 / MEMBERSHIP PLANS</p><h2>Choose your<br><em>access period.</em></h2></div><p>Pick a plan. Review the available access options.</p></div>
+      <div class="pricing-grid">
+        <article class="price-card"><span class="plan-duration">1 DAY</span><strong>€3.99</strong><p>Short-term access</p><a class="button button-outline" href="https://paypal.me/S1r0x/3.99" target="_blank" rel="noopener">Pay with PayPal ↗</a></article>
+        <article class="price-card"><span class="plan-duration">3 DAYS</span><strong>€8.99</strong><p>Three-day access</p><a class="button button-outline" href="https://paypal.me/S1r0x/8.99" target="_blank" rel="noopener">Pay with PayPal ↗</a></article>
+        <article class="price-card featured-price"><span class="plan-duration">1 WEEK</span><strong>€18.99</strong><p>Seven-day access</p><a class="button button-primary" href="https://paypal.me/S1r0x/18.99" target="_blank" rel="noopener">Pay with PayPal ↗</a></article>
+        <article class="price-card"><span class="plan-duration">30 DAYS</span><strong>€32.99</strong><p>Monthly access</p><a class="button button-outline" href="https://paypal.me/S1r0x/32.99" target="_blank" rel="noopener">Pay with PayPal ↗</a></article>
+        <article class="price-card"><span class="plan-duration">LIFETIME</span><strong>€114.99</strong><p>One-time purchase</p><a class="button button-outline" href="https://paypal.me/S1r0x/114.99" target="_blank" rel="noopener">Pay with PayPal ↗</a></article>
+      </div>
+      <div class="payment-note"><b>SECURE ORDER PROCESSING</b><p>Checkout and payment verification are not enabled in this preview. Orders should only be accepted once a verified server-side payment integration is configured.</p></div>
+    </section>
+    <section class="section container" id="support"><div class="section-heading"><div><p class="overline">02 / CUSTOMER CARE</p><h2>Need a hand?<br><em>Talk to us.</em></h2></div><p>For order questions, include your PayPal transaction reference. Never share your password.</p></div><div class="support-callout"><div><span class="plan-duration">MEMBER SUPPORT</span><h3>One conversation.<br><em>Clear answers.</em></h3><p>Our team can answer account and product questions.</p></div><a class="button button-primary button-large" href="https://discord.gg/GazRdp77p" target="_blank" rel="noopener">Join Discord ↗</a></div></section>
+
+    <section class="community-band" id="community">
+      <div class="container community-inner">
+        <div><p class="overline">02 / JOIN THE COMMUNITY</p><h2>Stay connected.<br><em>Get support.</em></h2><p>Join our official Discord for updates and help from the community.</p>
+          <a class="button button-primary button-large" href="https://discord.gg/GazRdp77p" target="_blank" rel="noopener">Join Discord ↗</a>
+        </div>
+        <div class="community-stamp"><img src="assets/ratexternal-rat-original.webp?v=3" alt="RATEXTERNAL rat logo"><span class="mono">RX / COMMUNITY</span><b>01</b></div>
+      </div>
+    </section>
+
+    <section class="section container account-section" id="account">
+      <div class="section-heading">
+        <div><p class="overline">03 / MEMBER ACCESS</p><h2>Your account.<br><em>Your space.</em></h2></div>
+        <p>Sign in to view your account and contact support about your order.</p>
+      </div>
+      <div class="account-panel">
+        <div class="account-panel-left"><div class="account-icon">R</div><p class="overline">RATEXTERNAL IDENTITY SYSTEM</p><h3>Start with<br>your account.</h3><p>Create your account to get started.</p><button class="button button-primary" data-open-auth="register">Create account <span>↗</span></button></div>
+        <div class="account-preview"><div class="preview-top mono"><span>MEMBER PREVIEW</span><span>◈ PRIVATE</span></div><div class="preview-user"><div class="avatar">R</div><div><b id="previewUsername">Your account.</b><small id="previewStatus">ACCOUNT / MEMBER ACCESS</small></div></div><div class="preview-row"><span>DISCORD</span><b id="discordVerificationStatus">NOT VERIFIED</b></div>
+          <a class="button button-outline discord-verify-button" id="discordVerifyButton" href="/.netlify/functions/discord-start">Verify with Discord ↗</a>
+          <p class="discord-verify-message" id="discordVerifyMessage" role="status" aria-live="polite"></p><div class="preview-row"><span>SUPPORT</span><b>MEMBER CENTRE</b></div><div class="preview-row"><span>SESSION</span><b id="sessionStatus">NOT SIGNED IN</b></div><button class="text-link preview-login" data-open-auth="login">Log in <span>↗</span></button><button class="text-link hidden" id="logoutButton">Log out ↗</button></div>
+      </div>
+    </section>
+
+    <section class="section container faq-section" id="faq">
+      <div class="section-heading"><div><p class="overline">04 / FAQ</p><h2>Frequently<br><em>asked questions.</em></h2></div><p>Got questions? Everything you need to know before you get started.</p></div>
+      <div class="faq-list">
+        <details><summary>What payment methods do you accept?<span>+</span></summary><p>We currently accept PayPal only. Use the PayPal links on the pricing cards. Payment must be reviewed before access is activated.</p></details>
+        <details><summary>How do I receive access after paying?<span>+</span></summary><p>Register or log in, then contact support with your PayPal transaction reference and a screenshot of the receipt. Our team will review the order and respond.</p></details>
+        <details><summary>How long does delivery take?<span>+</span></summary><p>Orders are reviewed manually. Delivery is not automatic, and processing time can vary depending on support availability.</p></details>
+        <details><summary>Is third-party game software risk-free?<span>+</span></summary><p>No. Third-party software may violate a game's terms and can lead to account restrictions or bans. We do not guarantee that any product is undetectable or risk-free.</p></details>
+        <details><summary>Which products are available?<span>+</span></summary><p>Check the Products section and our Discord for the current catalogue and availability.</p></details>
+        <details><summary>How do I get help?<span>+</span></summary><p>Join our Discord or email swamimora10@gmail.com. Never share your account password or payment card details.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-main"><a class="brand" href="#home"><img src="assets/ratexternal-rat-original.webp?v=3" alt="RATEXTERNAL rat logo" class="brand-mark"><span>RATEXTERNAL<small>.LOL</small></span></a><p class="mono">COMMUNITY · ACCOUNT · SUPPORT</p><a href="https://discord.gg/GazRdp77p" target="_blank" rel="noopener">DISCORD ↗</a></div>
+    <div class="container footer-bottom mono"><span>© 2026 RATEXTERNAL. ALL RIGHTS RESERVED.</span><a href="#faq">FAQ</a><a href="#home">BACK TO TOP ↑</a></div>
+  </footer>
+
+  <div class="modal-backdrop hidden" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+    <div class="auth-modal">
+      <button class="modal-close" id="closeAuth" aria-label="Cerrar">×</button>
+      <div class="modal-brand"><img src="assets/ratexternal-rat-original.webp?v=3" alt="RATEXTERNAL rat logo"><span>RATEXTERNAL / MEMBER ACCESS</span></div>
+      <div class="auth-tabs"><button class="active" data-auth-tab="login">Log in</button><button data-auth-tab="register">Create account</button></div>
+      <p class="overline">YOUR COMMUNITY · YOUR ACCOUNT</p><h2 id="authTitle">Welcome<br><em>back.</em></h2>
+      <form id="authForm">
+        <label id="usernameField" class="hidden">Username<input name="username" type="text" minlength="3" maxlength="24" autocomplete="username" placeholder="e.g. member01"></label>
+        <label>Email address<input name="email" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+        <label>Password<input name="password" type="password" minlength="8" autocomplete="current-password" placeholder="At least 8 characters" required></label>
+        <button class="button button-primary submit-button" type="submit">Log in <span>↗</span></button>
+        <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+      </form>
+      <p class="modal-foot mono">NEVER SHARE YOUR PASSWORD.</p>
+    </div>
+  </div>
+</body>
+</html>

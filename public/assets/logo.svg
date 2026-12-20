@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title">
+<title id="title">RATEXTERNAL rat emblem</title>
+<defs>
+ <linearGradient id="fur" x1=".15" y1=".05" x2=".85" y2="1"><stop stop-color="#ff7479"/><stop offset=".52" stop-color="#ed3038"/><stop offset="1" stop-color="#8d111b"/></linearGradient>
+ <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<!-- long, fine tail rising from the lower-left -->
+<path d="M17 145 C4 137 8 122 22 119 C34 116 38 126 31 132 C27 136 21 132 24 128" fill="none" stroke="url(#fur)" stroke-width="5" stroke-linecap="round"/>
+<path d="M28 129 C43 119 48 109 57 98" fill="none" stroke="url(#fur)" stroke-width="4" stroke-linecap="round"/>
+<!-- top-down rat body, head toward upper-right -->
+<g transform="rotate(43 91 67)" filter="url(#glow)">
+ <path d="M72 92 C59 80 57 58 66 40 C73 25 88 17 101 21 C116 25 126 41 126 59 C126 77 115 94 99 101 C89 105 79 101 72 92Z" fill="url(#fur)"/>
+ <path d="M69 43 C52 36 49 18 61 12 C75 8 84 23 82 35Z" fill="#b51e29" stroke="#ff777c" stroke-width="2"/>
+ <path d="M109 35 C113 18 130 12 138 23 C143 36 128 47 115 47Z" fill="#b51e29" stroke="#ff777c" stroke-width="2"/>
+ <path d="M61 58 C44 54 35 62 32 72 C44 77 55 74 66 68Z" fill="#d92a34"/>
+ <path d="M122 59 C138 55 148 63 151 73 C139 78 128 74 118 68Z" fill="#d92a34"/>
+ <ellipse cx="82" cy="56" rx="4" ry="5" fill="#16090a"/><ellipse cx="111" cy="56" rx="4" ry="5" fill="#16090a"/>
+ <path d="M91 70 Q97 65 103 70 Q102 79 97 81 Q92 79 91 70Z" fill="#ffb0b2"/>
+ <path d="M97 81 Q96 87 91 89 M97 81 Q101 87 106 88" fill="none" stroke="#641018" stroke-width="2" stroke-linecap="round"/>
+</g>
+</svg>
